@@ -1,0 +1,5 @@
+com\example\demo\PlanificationTests.class
+com\example\demo\AspectsTests.class
+com\example\demo\JpqlQueriesTests.class
+com\example\demo\KeywordSearchTests.class
+com\example\demo\AutoLocApiTests.class
